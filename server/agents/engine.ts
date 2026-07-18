@@ -1,4 +1,4 @@
-import type { AgentKey } from "../../contracts/agents";
+import type { AgentKey } from "../../contracts/agents.js";
 
 // ── 想法解析 ────────────────────────────────────────────────────
 

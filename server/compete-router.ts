@@ -1,10 +1,10 @@
 import { asc, desc, eq } from "drizzle-orm";
 import { TRPCError } from "@trpc/server";
 import { z } from "zod";
-import { getDb } from "./queries/connection";
-import { candidates, competitions } from "@db/schema";
-import { authedQuery, createRouter } from "./middleware";
-import { runCompetition } from "./agents/engine";
+import { getDb } from "./queries/connection.js";
+import { candidates, competitions } from "../db/schema.js";
+import { authedQuery, createRouter } from "./middleware.js";
+import { runCompetition } from "./agents/engine.js";
 
 export const competeRouter = createRouter({
   // 运行一轮竞赛：同一 prompt 由 3 个“模型风格”生成候选方案

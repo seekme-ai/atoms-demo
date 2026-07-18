@@ -1,10 +1,10 @@
 import { and, asc, desc, eq } from "drizzle-orm";
 import { TRPCError } from "@trpc/server";
 import { z } from "zod";
-import { getDb } from "./queries/connection";
-import { artifacts, messages, projects, tasks } from "@db/schema";
-import { authedQuery, createRouter } from "./middleware";
-import { APPROVAL_AFTER_STEP } from "../contracts/agents";
+import { getDb } from "./queries/connection.js";
+import { artifacts, messages, projects, tasks } from "../db/schema.js";
+import { authedQuery, createRouter } from "./middleware.js";
+import { APPROVAL_AFTER_STEP } from "../contracts/agents.js";
 import {
   analyzeIdea,
   chatReply,
@@ -16,7 +16,7 @@ import {
   runIris,
   runSarah,
   type IdeaContext,
-} from "./agents/engine";
+} from "./agents/engine.js";
 
 const STEP_RUNNERS = [runIris, runEmma, runBob, runAlex, runSarah, runDavid, runAdrian];
 

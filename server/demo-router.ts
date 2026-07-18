@@ -1,10 +1,10 @@
 import * as cookie from "cookie";
-import { Session } from "@contracts/constants";
-import { getSessionCookieOptions } from "./lib/cookies";
-import { env } from "./lib/env";
-import { signSessionToken } from "./kimi/session";
-import { upsertUser } from "./queries/users";
-import { createRouter, publicQuery } from "./middleware";
+import { Session } from "../contracts/constants.js";
+import { getSessionCookieOptions } from "./lib/cookies.js";
+import { env } from "./lib/env.js";
+import { signSessionToken } from "./kimi/session.js";
+import { upsertUser } from "./queries/users.js";
+import { createRouter, publicQuery } from "./middleware.js";
 
 const DEMO_UNION_ID = "atoms-demo-user";
 
